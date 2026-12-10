@@ -35,7 +35,6 @@ NODE_CLASS_MAPPINGS = {
     "DynamicOptionsNode": DynamicOptionsNode,
     "StringReverser": StringReverser,
     "Accepted Examples Viewer": AcceptedExamplesViewer,
-    "Dataset Reader": DatasetReader,
     "String Splitter": StringSplitter,
     "String List Viewer": StringListViewer,
     # "Show Text": ShowText,
